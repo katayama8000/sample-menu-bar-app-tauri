@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: transparent;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.panel {
+  background: rgba(65, 121, 54, 0.95);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    0 2px 8px rgba(0, 0, 0, 0.3);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #f0f0f0;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.title {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: -0.2px;
+  color: #ffffff;
+}
+
+#clock {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.38);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.3px;
+}
+
+.content {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9px;
+  padding: 8px 11px;
+  color: #f0f0f0;
+  font-size: 13px;
+  outline: none;
+  font-family: inherit;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+input:focus {
+  border-color: rgba(10, 132, 255, 0.65);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+button {
+  background: #0a84ff;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: -0.1px;
+  transition:
+    background 0.12s,
+    transform 0.08s;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: #1a8fff;
+}
+
+button:active {
+  background: #0060c7;
+  transform: scale(0.97);
+}
+
+#greet-msg {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 12.5px;
+  min-height: 20px;
+  line-height: 1.6;
+  padding: 4px 2px;
+}
